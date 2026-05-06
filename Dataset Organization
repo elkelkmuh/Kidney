@@ -1,0 +1,13 @@
+Dataset Organization
+
+The dataset should be arranged using a folder-based class structure:
+
+dataset/
+├── train/
+│   ├── Class1/
+│   ├── Class2/
+│   └── ...
+└── test/
+    ├── Class1/
+    ├── Class2/
+    └── ...
